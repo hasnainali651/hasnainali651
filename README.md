@@ -1,54 +1,61 @@
-<div align="center">
-
-# Hey, I'm Hasnain 👋
-
-### Full-stack developer · Building AI that turns prompts into working web apps
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=8B5CF6&center=true&vCenter=true&width=600&lines=Full-stack+dev+on+the+MERN+stack;Building+StoneWeave%2C+an+AI+vibe-coding+platform;Turning+natural+language+into+functional+web+apps" alt="Typing SVG" />
-
-<br/>
-
-![Profile views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile+views&color=8b5cf6&style=flat-square)
-![Followers](https://img.shields.io/github/followers/YOUR_USERNAME?style=flat-square&color=8b5cf6)
-
-</div>
-
+<h1 align="center">Hasnain Ali</h1>
+ 
+<p align="center">
+  <b>Full-stack developer building AI that turns ideas into working web apps.</b>
+</p>
+ 
+<p align="center">
+  <a href="https://www.linkedin.com/in/hasnainali0/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:hasnainalidev5@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=hasnainali651&label=Profile+views&color=0e75b6&style=flat-square" alt="Profile views" />
+</p>
+ 
 ---
-
-## 🚀 What I'm working on
-
-| Project | What it is |
-|---|---|
-| **🧵 StoneWeave** | AI-powered "vibe coding" platform that generates functional web apps from natural language prompts |
-| **📚 NextGen LMS** | MERN library management system with admin dashboard |
-
-## 🛠️ Tech stack
-
-**Frontend**
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white)
-
-**Backend**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-## 📊 GitHub stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
+ 
+### About
+ 
+I build full-stack products on the MERN stack, with a focus on clean interfaces, solid backends and AI-powered workflows. Currently working on **StoneWeave**, a platform that generates functional web apps from natural language prompts.
+ 
+---
+ 
+### Featured projects
+ 
+| | Project | Description | Stack |
+|---|---|---|---|
+| 🧵 | [**StoneWeave**](https://github.com/hasnainali651/stone_weave) | AI "vibe coding" platform that generates working web apps from plain-language prompts | Next.js · Node.js · MongoDB · AI |
+| 📚 | [**NextGen LMS**](https://github.com/hasnainali651/LMS-Library-Management-System) | Library management system with role-based access and an admin dashboard | MongoDB · Express · React · Node.js |
+ 
+---
+ 
+### Tech stack
+ 
+<p>
+  <img src="https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/Framer_Motion-111111?style=flat-square&logo=framer&logoColor=white" />
+  <img src="https://img.shields.io/badge/Three.js-111111?style=flat-square&logo=threedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-1B1F23?style=flat-square&logo=nodedotjs&logoColor=6CC24A" />
+  <img src="https://img.shields.io/badge/Express-111111?style=flat-square&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-0B2A1B?style=flat-square&logo=mongodb&logoColor=47A248" />
+  <img src="https://img.shields.io/badge/Git-1B1F23?style=flat-square&logo=git&logoColor=F05032" />
+</p>
+ 
+---
+ 
+### GitHub activity
+ 
+<p>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=hasnainali651&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hasnainali651&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" />
+</p>
+ 
+---
+ 
+<p align="center">
+  <i>Open to collaborations on AI tooling and full-stack products. Let's talk.</i>
+</p>
+ username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
 
 <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
