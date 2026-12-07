@@ -43,12 +43,11 @@ I build full-stack products on the MERN stack, with a focus on clean interfaces,
 
 ---
 
-### GitHub activity
+### Currently
 
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=hasnainali651&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hasnainali651&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" />
-</p>
+- 🔭 Building **[StoneWeave](https://github.com/hasnainali651/stone_weave)**, turning natural language prompts into functional web apps
+- 🎨 Crafting immersive interfaces with Framer Motion and Three.js
+- 🌱 Sharpening my full-stack architecture and AI workflow skills
 
 ---
 
